@@ -13,3 +13,4 @@
     * Para facebook las instrucciones están en el comando `joboffers/management/commands/create_facebook_page_token.py`
  * Agregar un job de cron para correr el comando `expire_old_offers`.
  * Agregar un job de cron para correr el comando `notify_pending_moderation_offers`.
+ * Hacer que asigne el usuario al crear una nueva compañía.
